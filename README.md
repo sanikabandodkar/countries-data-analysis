@@ -21,8 +21,9 @@ Exploratory data analysis of an Countries dataset using Python and Pandas.
 - Countries.csv: Dataset used for analysis.
 
 ## How to Run
-Install dependencies:
+Install the required libraries:
 
+```bash
 pip install pandas numpy jupyter
-
-Open Countries.ipynb using Jupyter Notebook and run the cells.
+```
+Open `Countries.ipynb` using Jupyter Notebook and run the cells.
